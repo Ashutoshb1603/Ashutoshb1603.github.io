@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48">
+  <rect width="48" height="48" rx="24" fill="#0d1117"/>
+  <circle cx="24" cy="24" r="22.5" fill="none" stroke="#a78bfa" stroke-opacity=".62"/>
+  <text x="24" y="29" fill="#a78bfa" font-family="ui-monospace,monospace" font-size="13" text-anchor="middle">AB</text>
+</svg>
