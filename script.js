@@ -109,5 +109,4 @@
     try { localStorage.setItem('portfolio-theme', next); } catch { /* Theme still works when storage is unavailable. */ }
   });
 
-  document.getElementById('year').textContent = new Date().getFullYear();
 })();
